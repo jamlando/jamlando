@@ -9,15 +9,16 @@ type SocialButtonProps = {
   href: string
   icon: React.ReactNode
   tooltip: string
+  external?: boolean
 }
 
-export const SocialButton = ({ tooltip, href, icon }: SocialButtonProps) => {
+export const SocialButton = ({ tooltip, href, icon, external }: SocialButtonProps) => {
   return (
     <Tooltip text={tooltip} direction="top">
       <Link
         href={href}
         className={styles.icon}
-        external
+        external={external}
         onClick={() =>
           track('clicked social link', {
             type: tooltip.toLowerCase(),

@@ -1,6 +1,6 @@
 import { SocialButton } from './social-button'
 import styles from './socials.module.css'
-import { GitHub, Twitter, Mail, RSS } from '@components/icons'
+import { GitHub, Twitter, Mail, RSS, LinkedIn } from '@components/icons'
 
 const Socials = (props: Omit<React.HTMLProps<HTMLDivElement>, 'className'>) => {
   return (
@@ -9,6 +9,12 @@ const Socials = (props: Omit<React.HTMLProps<HTMLDivElement>, 'className'>) => {
         href="https://github.com/jamlando"
         icon={<GitHub strokeWidth={2} />}
         tooltip="GitHub"
+      />
+      <SocialButton
+        href="https://www.linkedin.com/in/taylorlarson5/"
+        icon={<LinkedIn />}
+        tooltip="LinkedIn"
+        external
       />
       <SocialButton
         href="https://twitter.com/jamlando"
