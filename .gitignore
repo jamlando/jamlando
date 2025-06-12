@@ -19,3 +19,5 @@ yalc.lock
 # next bundle analyzer
 analyze/
 .env*.local
+
+.cursor/
